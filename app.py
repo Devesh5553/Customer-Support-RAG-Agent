@@ -40,7 +40,6 @@ NovaSphere's internal knowledge base.
 - RAG using FAISS
 - Gemini 2.5 Flash
 - Conversational Memory
-- Source Citations
 """
     )
 

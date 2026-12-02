@@ -9,13 +9,11 @@ from pathlib import Path
 import re
 
 from langchain_core.documents import Document
-from langchain_community.document_loaders import PyPDFLoader, TextLoader
+from langchain_community.document_loaders import PyPDFLoader
 
 
 def load_documents(file_path: str):
-    """
-    Load a PDF or TXT file.
-    """
+
 
     path = Path(file_path).resolve()
 
