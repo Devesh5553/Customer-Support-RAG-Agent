@@ -85,7 +85,16 @@ def ask(question: str, session_id: str = "default"):
         )
     )
 
-    return response.content, sources
+    if isinstance(response.content, list):
+        answer = "".join(
+            block.get("text", "")
+            for block in response.content
+            if isinstance(block, dict) and block.get("type") == "text"
+        )
+    else:
+        answer = response.content
+
+    return answer, sources
 
 if __name__ == "__main__":
 
